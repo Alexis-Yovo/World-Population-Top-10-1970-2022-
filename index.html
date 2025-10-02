@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Population Mondiale 1970–2022 - Top 10 Pays</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #360794;
+      color: white;
+    }
+    .chart-container {
+      max-width: 1000px;
+      margin: auto;
+    }
+    .bar {
+      fill: steelblue;
+    }
+    .bar:hover {
+      fill: orange;
+    }
+    .axis {
+      font-size: 12px;
+    }
+    .label {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .controls {
+      text-align: center;
+      margin: 15px 0;
+    }
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .year-display {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 10px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="chart-container">
+    <h1>Population Mondiale (1970–2022) - Top 10 Pays</h1>
+    <div class="controls">
+      <button id="play-btn">Lire</button>
+      <button id="pause-btn" disabled>Pause</button>
+    </div>
+    <div class="year-display" id="year-display">1970</div>
+    <div id="chart"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
